@@ -9,6 +9,14 @@ namespace TimeRewindGame.Core
         [SerializeField] private KeyCode rewindKey = KeyCode.R;
         [SerializeField] private KeyCode timePulseKey = KeyCode.T;
 
+        private void Awake()
+        {
+            if (recorder == null)
+            {
+                recorder = FindObjectOfType<TimeRecorder>();
+            }
+        }
+
         private void Update()
         {
             if (Input.GetKeyDown(rewindKey) && recorder != null)
@@ -18,7 +26,10 @@ namespace TimeRewindGame.Core
 
             if (Input.GetKeyDown(timePulseKey))
             {
-                // Placeholder ability hook for future time pulse upgrades.
+                if (recorder != null)
+                {
+                    recorder.Rewind();
+                }
             }
         }
     }
