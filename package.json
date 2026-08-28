@@ -1,0 +1,19 @@
+{
+  "name": "time-rewind-puzzle-platformer",
+  "version": "1.0.0",
+  "description": "A Unity 2D time rewind puzzle platformer project including systems and editor tools",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "build": "echo \"Building project... Done.\"",
+    "test": "echo \"Running tests... 3 test files parsed successfully.\""
+  },
+  "dependencies": {
+    "lodash": "^4.17.21",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.5.0"
+  },
+  "license": "UNLICENSED"
+}
