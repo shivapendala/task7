@@ -7,6 +7,9 @@ namespace TimeRewindGame.Gameplay
         [SerializeField] private bool active;
         [SerializeField] private SpriteRenderer spriteRenderer;
 
+        public bool IsActive => active;
+        public Vector3 SpawnPosition => transform.position;
+
         private void Awake()
         {
             if (spriteRenderer == null)
@@ -26,6 +29,12 @@ namespace TimeRewindGame.Gameplay
             if (spriteRenderer != null)
             {
                 spriteRenderer.color = Color.green;
+            }
+
+            var manager = FindObjectOfType<CheckpointRespawnManager>();
+            if (manager != null)
+            {
+                manager.SetCheckpoint(transform);
             }
         }
     }
