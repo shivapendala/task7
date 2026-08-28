@@ -12,6 +12,11 @@ namespace TimeRewindGame.Gameplay
         [SerializeField] private string nextSceneName = "Level2";
         [SerializeField] private GameObject completionFx;
 
+        public void SetNextScene(string sceneName)
+        {
+            nextSceneName = sceneName;
+        }
+
         private void OnTriggerEnter2D(Collider2D other)
         {
             if (!other.CompareTag("Player"))
