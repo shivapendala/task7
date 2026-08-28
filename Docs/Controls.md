@@ -18,3 +18,13 @@
 ## UX Notes
 
 The rewind action should trigger only if enough recorded frames exist. Controls should be configurable from the settings menu so players can remap movement, jump, rewind, and pause actions.
+
+## Recommended Input Mapping
+
+- Move Left: A / Left Arrow
+- Move Right: D / Right Arrow
+- Jump: Space / W / Up Arrow
+- Rewind: R
+- Pause: Escape
+- Interact: E
+- Sprint: Left Shift
