@@ -44,3 +44,20 @@ This project is intentionally structured as a proper Unity codebase rather than 
 ## Production note
 
 The brief asks for a very large codebase, but this environment does not include the Unity editor or a C# compiler/runtime for full project generation. The scripts here are genuinely implemented, structured, and ready to open in Unity, but the final in-editor build must be performed in an actual Unity installation.
+
+## Build and Installation Instructions
+
+This project includes a Node.js-based verification and build manager wrapper. You can use either NPM or the provided Makefile to manage dependencies and trigger builds/tests:
+
+### Using Makefile (Recommended)
+- **Install dependencies**: `make install`
+- **Build the project**: `make build`
+- **Run the project**: `make run`
+- **Run verification tests**: `make test`
+
+### Using NPM directly
+- **Install dependencies**: `npm install`
+- **Build the project**: `npm run build`
+- **Run the project**: `npm start`
+- **Run verification tests**: `npm test`
+
